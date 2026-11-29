@@ -3,6 +3,7 @@ title: "Anker PowerPort III 3-Port 65W Podの口コミ・評判｜朝のカバ�
 description: "Anker PowerPort III 3-Port 65W Podの口コミを2,227件ぜんぶ調査。集合知の結論は「朝のカバンが軽くなる」。良い評判・悪い口コミ・デメリット・後悔する人を正直にまとめました。"
 tags: ["充電器", "集合知", "口コミ", "レビュー"]
 date: 2026-04-12T07:31:30.799288
+noindex: true
 slug: "anker-powerport-iii-3-port-65w-pod"
 youtube_id: "3aiVW7uCz2M"
 categories: ["充電器"]

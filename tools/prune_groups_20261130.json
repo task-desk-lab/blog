@@ -1,0 +1,705 @@
+{
+ "policy": "direction v5 §5 taskdesklab 11/23 row (run 2026-11-30): published >120d (date < 2026-08-02), GSC 90d (2026-08-31..11-29) imp<10 and clk=0, contextual inbound links from other content = 0, not already noindex. Sorted by imp desc then pos asc, alternately assigned treat/control. Treat = front matter noindex: true (GitHub Pages has no 301; no merges).",
+ "decided": "2026-11-30",
+ "judge": "2026-12-28",
+ "treat": [
+  {
+   "slug": "logicool-ergo-m575s",
+   "file": "reviews/logicool-ergo-m575s.md",
+   "date": "2026-04-19",
+   "imp": 9,
+   "clk": 0,
+   "pos": 7.888888888888889
+  },
+  {
+   "slug": "タニタ-体組成計",
+   "file": "reviews/タニタ-体組成計.md",
+   "date": "2026-04-27",
+   "imp": 9,
+   "clk": 0,
+   "pos": 9.777777777777779
+  },
+  {
+   "slug": "lamy-safari-ボールペン",
+   "file": "reviews/lamy-safari-ボールペン.md",
+   "date": "2026-07-25",
+   "imp": 9,
+   "clk": 0,
+   "pos": 14.666666666666666
+  },
+  {
+   "slug": "ゼブラ-マッキー-油性マーカー",
+   "file": "reviews/ゼブラ-マッキー-油性マーカー.md",
+   "date": "2026-05-05",
+   "imp": 8,
+   "clk": 0,
+   "pos": 10.125
+  },
+  {
+   "slug": "マルチカードリーダー",
+   "file": "reviews/マルチカードリーダー.md",
+   "date": "2026-07-30",
+   "imp": 8,
+   "clk": 0,
+   "pos": 12.25
+  },
+  {
+   "slug": "プラス-ホワイトボード",
+   "file": "reviews/プラス-ホワイトボード.md",
+   "date": "2026-05-19",
+   "imp": 7,
+   "clk": 0,
+   "pos": 10.714285714285714
+  },
+  {
+   "slug": "bluetooth-スピーカー-マイク付き",
+   "file": "reviews/bluetooth-スピーカー-マイク付き.md",
+   "date": "2026-07-31",
+   "imp": 7,
+   "clk": 0,
+   "pos": 15.571428571428571
+  },
+  {
+   "slug": "fellowes-シュレッダー",
+   "file": "reviews/fellowes-シュレッダー.md",
+   "date": "2026-05-07",
+   "imp": 6,
+   "clk": 0,
+   "pos": 5.5
+  },
+  {
+   "slug": "yogamat-ヨガマット-6mm",
+   "file": "reviews/yogamat-ヨガマット-6mm.md",
+   "date": "2026-07-19",
+   "imp": 6,
+   "clk": 0,
+   "pos": 8.5
+  },
+  {
+   "slug": "marshall-acton-ii-home",
+   "file": "reviews/marshall-acton-ii-home.md",
+   "date": "2026-07-13",
+   "imp": 6,
+   "clk": 0,
+   "pos": 9.833333333333334
+  },
+  {
+   "slug": "パイロット-ツープラスワン",
+   "file": "reviews/パイロット-ツープラスワン.md",
+   "date": "2026-06-09",
+   "imp": 6,
+   "clk": 0,
+   "pos": 14.833333333333334
+  },
+  {
+   "slug": "nature-remo-mini",
+   "file": "reviews/nature-remo-mini.md",
+   "date": "2026-06-21",
+   "imp": 6,
+   "clk": 0,
+   "pos": 17.833333333333332
+  },
+  {
+   "slug": "irobot-roomba-i3",
+   "file": "reviews/irobot-roomba-i3.md",
+   "date": "2026-04-28",
+   "imp": 6,
+   "clk": 0,
+   "pos": 21.666666666666668
+  },
+  {
+   "slug": "apple-airtag",
+   "file": "reviews/apple-airtag.md",
+   "date": "2026-05-09",
+   "imp": 5,
+   "clk": 0,
+   "pos": 5.6
+  },
+  {
+   "slug": "コクヨ-ホワイトボード",
+   "file": "reviews/コクヨ-ホワイトボード.md",
+   "date": "2026-05-13",
+   "imp": 5,
+   "clk": 0,
+   "pos": 6.6
+  },
+  {
+   "slug": "キングジム-ブギーボード",
+   "file": "reviews/キングジム-ブギーボード.md",
+   "date": "2026-04-26",
+   "imp": 5,
+   "clk": 0,
+   "pos": 8.8
+  },
+  {
+   "slug": "赤外線温度計",
+   "file": "reviews/赤外線温度計.md",
+   "date": "2026-08-01",
+   "imp": 5,
+   "clk": 0,
+   "pos": 11.2
+  },
+  {
+   "slug": "noblechairs-epic-ゲーミングチェア",
+   "file": "reviews/noblechairs-epic-ゲーミングチェア.md",
+   "date": "2026-07-02",
+   "imp": 5,
+   "clk": 0,
+   "pos": 11.8
+  },
+  {
+   "slug": "シロカ-全自動コーヒーメーカー",
+   "file": "reviews/シロカ-全自動コーヒーメーカー.md",
+   "date": "2026-04-28",
+   "imp": 5,
+   "clk": 0,
+   "pos": 14.4
+  },
+  {
+   "slug": "エレコム-電源タップ-雷ガード",
+   "file": "reviews/エレコム-電源タップ-雷ガード.md",
+   "date": "2026-04-14",
+   "imp": 4,
+   "clk": 0,
+   "pos": 7.5
+  },
+  {
+   "slug": "anker-powerline-iii-flow-usb-c-ケーブル",
+   "file": "reviews/anker-powerline-iii-flow-usb-c-ケーブル.md",
+   "date": "2026-05-06",
+   "imp": 4,
+   "clk": 0,
+   "pos": 9.0
+  },
+  {
+   "slug": "anker-736-charger-nano-ii-100w",
+   "file": "reviews/anker-736-charger-nano-ii-100w.md",
+   "date": "2026-04-30",
+   "imp": 4,
+   "clk": 0,
+   "pos": 12.25
+  },
+  {
+   "slug": "カシオ-電子辞書-ex-word",
+   "file": "reviews/カシオ-電子辞書-ex-word.md",
+   "date": "2026-05-08",
+   "imp": 4,
+   "clk": 0,
+   "pos": 18.0
+  },
+  {
+   "slug": "epson-ew-m754",
+   "file": "reviews/epson-ew-m754.md",
+   "date": "2026-07-15",
+   "imp": 3,
+   "clk": 0,
+   "pos": 5.666666666666667
+  },
+  {
+   "slug": "lemnos-edge-clock",
+   "file": "reviews/lemnos-edge-clock.md",
+   "date": "2026-07-01",
+   "imp": 3,
+   "clk": 0,
+   "pos": 7.0
+  },
+  {
+   "slug": "creative-pebble-v3",
+   "file": "reviews/creative-pebble-v3.md",
+   "date": "2026-05-09",
+   "imp": 3,
+   "clk": 0,
+   "pos": 8.0
+  },
+  {
+   "slug": "サンワダイレクト-モニター台-引き出し付き",
+   "file": "reviews/サンワダイレクト-モニター台-引き出し付き.md",
+   "date": "2026-05-17",
+   "imp": 3,
+   "clk": 0,
+   "pos": 13.0
+  },
+  {
+   "slug": "bauhutte-ゲーミングデスク",
+   "file": "reviews/bauhutte-ゲーミングデスク.md",
+   "date": "2026-05-10",
+   "imp": 2,
+   "clk": 0,
+   "pos": 5.0
+  },
+  {
+   "slug": "rotring-rapid-pro",
+   "file": "reviews/rotring-rapid-pro.md",
+   "date": "2026-07-01",
+   "imp": 2,
+   "clk": 0,
+   "pos": 7.0
+  },
+  {
+   "slug": "姿勢矯正座布団-低反発",
+   "file": "reviews/姿勢矯正座布団-低反発.md",
+   "date": "2026-07-21",
+   "imp": 2,
+   "clk": 0,
+   "pos": 7.5
+  },
+  {
+   "slug": "コクヨ-ビートルティップ-蛍光ペン",
+   "file": "reviews/コクヨ-ビートルティップ-蛍光ペン.md",
+   "date": "2026-05-04",
+   "imp": 2,
+   "clk": 0,
+   "pos": 8.5
+  },
+  {
+   "slug": "nespresso-ヴァーチュオ-ポップ",
+   "file": "reviews/nespresso-ヴァーチュオ-ポップ.md",
+   "date": "2026-04-23",
+   "imp": 2,
+   "clk": 0,
+   "pos": 10.0
+  },
+  {
+   "slug": "セイコー-目覚まし時計",
+   "file": "reviews/セイコー-目覚まし時計.md",
+   "date": "2026-05-13",
+   "imp": 2,
+   "clk": 0,
+   "pos": 12.5
+  },
+  {
+   "slug": "jackery-ポータブル電源-240",
+   "file": "reviews/jackery-ポータブル電源-240.md",
+   "date": "2026-04-27",
+   "imp": 2,
+   "clk": 0,
+   "pos": 39.0
+  },
+  {
+   "slug": "switchbot-ロボット掃除機",
+   "file": "reviews/switchbot-ロボット掃除機.md",
+   "date": "2026-04-25",
+   "imp": 1,
+   "clk": 0,
+   "pos": 5.0
+  },
+  {
+   "slug": "サンワダイレクト-腰当てクッション",
+   "file": "reviews/サンワダイレクト-腰当てクッション.md",
+   "date": "2026-05-04",
+   "imp": 1,
+   "clk": 0,
+   "pos": 7.0
+  },
+  {
+   "slug": "バルミューダ-グリーンファン",
+   "file": "reviews/バルミューダ-グリーンファン.md",
+   "date": "2026-04-20",
+   "imp": 1,
+   "clk": 0,
+   "pos": 10.0
+  },
+  {
+   "slug": "boyata-ノートpcスタンド",
+   "file": "reviews/boyata-ノートpcスタンド.md",
+   "date": "2026-04-19",
+   "imp": 1,
+   "clk": 0,
+   "pos": 31.0
+  },
+  {
+   "slug": "anker-powerport-iii-3-port-65w-pod",
+   "file": "reviews/anker-powerport-iii-3-port-65w-pod.md",
+   "date": "2026-04-12",
+   "imp": 0,
+   "clk": 0,
+   "pos": null
+  },
+  {
+   "slug": "switchbot-カーテン",
+   "file": "reviews/switchbot-カーテン.md",
+   "date": "2026-04-26",
+   "imp": 0,
+   "clk": 0,
+   "pos": null
+  },
+  {
+   "slug": "アイリスオーヤマ-シュレッダー-a4",
+   "file": "reviews/アイリスオーヤマ-シュレッダー-a4.md",
+   "date": "2026-04-19",
+   "imp": 0,
+   "clk": 0,
+   "pos": null
+  },
+  {
+   "slug": "ケーブルクリップanker",
+   "file": "reviews/ケーブルクリップanker.md",
+   "date": "2026-04-17",
+   "imp": 0,
+   "clk": 0,
+   "pos": null
+  },
+  {
+   "slug": "サンワダイレクト-usbハブ-7ポート-400-hub040",
+   "file": "reviews/サンワダイレクト-usbハブ-7ポート-400-hub040.md",
+   "date": "2026-04-17",
+   "imp": 0,
+   "clk": 0,
+   "pos": null
+  },
+  {
+   "slug": "ロルバーン-ポケット付メモ",
+   "file": "reviews/ロルバーン-ポケット付メモ.md",
+   "date": "2026-04-13",
+   "imp": 0,
+   "clk": 0,
+   "pos": null
+  }
+ ],
+ "control": [
+  {
+   "slug": "ニチバン-テープカッター",
+   "file": "reviews/ニチバン-テープカッター.md",
+   "date": "2026-05-16",
+   "imp": 9,
+   "clk": 0,
+   "pos": 9.666666666666666
+  },
+  {
+   "slug": "shure-mv7",
+   "file": "reviews/shure-mv7.md",
+   "date": "2026-06-21",
+   "imp": 9,
+   "clk": 0,
+   "pos": 11.222222222222221
+  },
+  {
+   "slug": "ricoh-gr-iii",
+   "file": "reviews/ricoh-gr-iii.md",
+   "date": "2026-06-24",
+   "imp": 9,
+   "clk": 0,
+   "pos": 16.22222222222222
+  },
+  {
+   "slug": "象印-スチーム式加湿器",
+   "file": "reviews/象印-スチーム式加湿器.md",
+   "date": "2026-04-24",
+   "imp": 8,
+   "clk": 0,
+   "pos": 10.875
+  },
+  {
+   "slug": "カール事務器-ディスクカッター",
+   "file": "reviews/カール事務器-ディスクカッター.md",
+   "date": "2026-05-05",
+   "imp": 7,
+   "clk": 0,
+   "pos": 7.857142857142857
+  },
+  {
+   "slug": "shokz-openfit-air",
+   "file": "reviews/shokz-openfit-air.md",
+   "date": "2026-05-07",
+   "imp": 7,
+   "clk": 0,
+   "pos": 13.142857142857142
+  },
+  {
+   "slug": "eufy-security-2c",
+   "file": "reviews/eufy-security-2c.md",
+   "date": "2026-05-28",
+   "imp": 7,
+   "clk": 0,
+   "pos": 16.57142857142857
+  },
+  {
+   "slug": "山崎実業-ペン立て-tower",
+   "file": "reviews/山崎実業-ペン立て-tower.md",
+   "date": "2026-04-24",
+   "imp": 6,
+   "clk": 0,
+   "pos": 7.666666666666667
+  },
+  {
+   "slug": "バウヒュッテ-l字デスク",
+   "file": "reviews/バウヒュッテ-l字デスク.md",
+   "date": "2026-05-26",
+   "imp": 6,
+   "clk": 0,
+   "pos": 8.833333333333332
+  },
+  {
+   "slug": "moft-ノートpcスタンド",
+   "file": "reviews/moft-ノートpcスタンド.md",
+   "date": "2026-05-31",
+   "imp": 6,
+   "clk": 0,
+   "pos": 10.5
+  },
+  {
+   "slug": "cocopar-15.6インチ-モバイルモニター",
+   "file": "reviews/cocopar-15.6インチ-モバイルモニター.md",
+   "date": "2026-05-06",
+   "imp": 6,
+   "clk": 0,
+   "pos": 15.833333333333334
+  },
+  {
+   "slug": "tile-mate",
+   "file": "reviews/tile-mate.md",
+   "date": "2026-05-11",
+   "imp": 6,
+   "clk": 0,
+   "pos": 18.5
+  },
+  {
+   "slug": "hhkb-studio",
+   "file": "reviews/hhkb-studio.md",
+   "date": "2026-04-21",
+   "imp": 6,
+   "clk": 0,
+   "pos": 37.0
+  },
+  {
+   "slug": "philips-hue-ホワイトグラデーション",
+   "file": "reviews/philips-hue-ホワイトグラデーション.md",
+   "date": "2026-05-17",
+   "imp": 5,
+   "clk": 0,
+   "pos": 6.0
+  },
+  {
+   "slug": "delonghi-マグニフィカ-スタート",
+   "file": "reviews/delonghi-マグニフィカ-スタート.md",
+   "date": "2026-05-17",
+   "imp": 5,
+   "clk": 0,
+   "pos": 7.0
+  },
+  {
+   "slug": "サンワダイレクト-ノートpc冷却台",
+   "file": "reviews/サンワダイレクト-ノートpc冷却台.md",
+   "date": "2026-04-30",
+   "imp": 5,
+   "clk": 0,
+   "pos": 8.8
+  },
+  {
+   "slug": "hydro-flask-ウォーターボトル",
+   "file": "reviews/hydro-flask-ウォーターボトル.md",
+   "date": "2026-05-09",
+   "imp": 5,
+   "clk": 0,
+   "pos": 11.4
+  },
+  {
+   "slug": "logicool-lift",
+   "file": "reviews/logicool-lift.md",
+   "date": "2026-04-24",
+   "imp": 5,
+   "clk": 0,
+   "pos": 12.8
+  },
+  {
+   "slug": "サンワダイレクト-フットレスト",
+   "file": "reviews/サンワダイレクト-フットレスト.md",
+   "date": "2026-04-22",
+   "imp": 4,
+   "clk": 0,
+   "pos": 6.75
+  },
+  {
+   "slug": "ジブン手帳-biz",
+   "file": "reviews/ジブン手帳-biz.md",
+   "date": "2026-04-20",
+   "imp": 4,
+   "clk": 0,
+   "pos": 8.75
+  },
+  {
+   "slug": "ドリテック-デジタルタイマー",
+   "file": "reviews/ドリテック-デジタルタイマー.md",
+   "date": "2026-05-14",
+   "imp": 4,
+   "clk": 0,
+   "pos": 10.25
+  },
+  {
+   "slug": "anker-nebula-capsule",
+   "file": "reviews/anker-nebula-capsule.md",
+   "date": "2026-04-28",
+   "imp": 4,
+   "clk": 0,
+   "pos": 14.5
+  },
+  {
+   "slug": "kalita-ウェーブドリッパー",
+   "file": "reviews/kalita-ウェーブドリッパー.md",
+   "date": "2026-05-19",
+   "imp": 4,
+   "clk": 0,
+   "pos": 28.75
+  },
+  {
+   "slug": "タイガー-電気ケトル",
+   "file": "reviews/タイガー-電気ケトル.md",
+   "date": "2026-04-30",
+   "imp": 3,
+   "clk": 0,
+   "pos": 6.333333333333333
+  },
+  {
+   "slug": "モニター保護フィルム-24インチ",
+   "file": "reviews/モニター保護フィルム-24インチ.md",
+   "date": "2026-07-22",
+   "imp": 3,
+   "clk": 0,
+   "pos": 7.666666666666667
+  },
+  {
+   "slug": "調光-led-パネルライト",
+   "file": "reviews/調光-led-パネルライト.md",
+   "date": "2026-08-01",
+   "imp": 3,
+   "clk": 0,
+   "pos": 8.0
+  },
+  {
+   "slug": "qrio-lock",
+   "file": "reviews/qrio-lock.md",
+   "date": "2026-05-02",
+   "imp": 3,
+   "clk": 0,
+   "pos": 33.666666666666664
+  },
+  {
+   "slug": "エレコム-ケーブルボックス",
+   "file": "reviews/エレコム-ケーブルボックス.md",
+   "date": "2026-05-11",
+   "imp": 2,
+   "clk": 0,
+   "pos": 6.5
+  },
+  {
+   "slug": "brother-ピータッチ-キューブ",
+   "file": "reviews/brother-ピータッチ-キューブ.md",
+   "date": "2026-04-21",
+   "imp": 2,
+   "clk": 0,
+   "pos": 7.5
+  },
+  {
+   "slug": "コクヨ-クリップボード-a4",
+   "file": "reviews/コクヨ-クリップボード-a4.md",
+   "date": "2026-05-05",
+   "imp": 2,
+   "clk": 0,
+   "pos": 8.5
+  },
+  {
+   "slug": "ugreen-usb-c-ドッキングステーション-10-in-1",
+   "file": "reviews/ugreen-usb-c-ドッキングステーション-10-in-1.md",
+   "date": "2026-05-08",
+   "imp": 2,
+   "clk": 0,
+   "pos": 9.0
+  },
+  {
+   "slug": "シチズン-目覚まし時計",
+   "file": "reviews/シチズン-目覚まし時計.md",
+   "date": "2026-05-10",
+   "imp": 2,
+   "clk": 0,
+   "pos": 12.5
+  },
+  {
+   "slug": "switchbot-指ロボット",
+   "file": "reviews/switchbot-指ロボット.md",
+   "date": "2026-05-07",
+   "imp": 2,
+   "clk": 0,
+   "pos": 16.0
+  },
+  {
+   "slug": "山崎実業-ケーブルボックス-tower",
+   "file": "reviews/山崎実業-ケーブルボックス-tower.md",
+   "date": "2026-04-26",
+   "imp": 1,
+   "clk": 0,
+   "pos": 2.0
+  },
+  {
+   "slug": "switchbot-スマートロック",
+   "file": "reviews/switchbot-スマートロック.md",
+   "date": "2026-04-25",
+   "imp": 1,
+   "clk": 0,
+   "pos": 6.0
+  },
+  {
+   "slug": "switchbot-プラグミニ",
+   "file": "reviews/switchbot-プラグミニ.md",
+   "date": "2026-05-06",
+   "imp": 1,
+   "clk": 0,
+   "pos": 10.0
+  },
+  {
+   "slug": "パナソニック-全自動コーヒーメーカー",
+   "file": "reviews/パナソニック-全自動コーヒーメーカー.md",
+   "date": "2026-05-11",
+   "imp": 1,
+   "clk": 0,
+   "pos": 11.0
+  },
+  {
+   "slug": "anker-nebula-capsule-ii",
+   "file": "reviews/anker-nebula-capsule-ii.md",
+   "date": "2026-07-07",
+   "imp": 0,
+   "clk": 0,
+   "pos": null
+  },
+  {
+   "slug": "logitech-g502-hero",
+   "file": "reviews/logitech-g502-hero.md",
+   "date": "2026-07-06",
+   "imp": 0,
+   "clk": 0,
+   "pos": null
+  },
+  {
+   "slug": "switchbot-スマート電球-e26",
+   "file": "reviews/switchbot-スマート電球-e26.md",
+   "date": "2026-05-03",
+   "imp": 0,
+   "clk": 0,
+   "pos": null
+  },
+  {
+   "slug": "キングジム-テプラ-pro-sr-gl1",
+   "file": "reviews/キングジム-テプラ-pro-sr-gl1.md",
+   "date": "2026-04-16",
+   "imp": 0,
+   "clk": 0,
+   "pos": null
+  },
+  {
+   "slug": "サンワサプライ-ケーブルトレー",
+   "file": "reviews/サンワサプライ-ケーブルトレー.md",
+   "date": "2026-04-14",
+   "imp": 0,
+   "clk": 0,
+   "pos": null
+  },
+  {
+   "slug": "スマート-rgb-電球-e26",
+   "file": "reviews/スマート-rgb-電球-e26.md",
+   "date": "2026-08-01",
+   "imp": 0,
+   "clk": 0,
+   "pos": null
+  }
+ ]
+}

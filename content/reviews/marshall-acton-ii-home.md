@@ -2,6 +2,7 @@
 title: "Marshall Acton II Homeの口コミ・評判｜ギターアンプの見た目で部屋の主役になる【2026】"
 description: "Marshall Acton II Homeの口コミを310件ぜんぶ調査。集合知の結論は「ギターアンプの見た目で部屋の主役になる」。良い評判・悪い口コミ・デメリット・後悔する人を正直にまとめました。"
 date: 2026-07-13T07:19:40.863200
+noindex: true
 slug: "marshall-acton-ii-home"
 categories: ["プレミアムスマートスピーカー"]
 tags: ["プレミアムスマートスピーカー", "集合知", "口コミ", "レビュー"]

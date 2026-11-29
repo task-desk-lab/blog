@@ -2,6 +2,7 @@
 title: "Creative Pebble V3の口コミ・評判｜4,000円でデスクの音が別物になる【2026】"
 description: "Creative Pebble V3の口コミを1,515件ぜんぶ調査。集合知の結論は「4,000円でデスクの音が別物になる」。良い評判・悪い口コミ・デメリット・後悔する人を正直にまとめました。"
 date: 2026-05-09T07:47:06.474503
+noindex: true
 lastmod: 2026-07-25T23:00:00+09:00
 slug: "creative-pebble-v3"
 categories: ["PCスピーカー"]

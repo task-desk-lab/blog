@@ -213,14 +213,17 @@
   {{ $hubPages := slice }}
   {{ with .Params.hub_items }}
     {{ range . }}{{ with $.Site.GetPage (printf "/reviews/%s" .) }}{{ $hubPages = $hubPages | append . }}{{ end }}{{ end }}
-    {{ $hubGrid = partial "hub_grid.html" (dict "pages" $hubPages "site" $.Site) }}
+    {{ $hubGrid = partial "hub_grid.html" (dict "pages" $hubPages "site" $.Site "plain" $.Params.hub_plain "notes" $.Params.hub_notes) }}
   {{ end }}
   {{/* Hub comparison table (2026-09-09): the generated markdown table has
        不明/— cells and no images or CTAs, so swap the first content table for
        the front-matter-driven hub_compare partial. The markdown source stays
        untouched (defab_gate scans it); if the partial yields no rows the
        styled markdown table remains as fallback. */}}
-  {{ if and .Params.hub $hubPages }}
+  {{/* hub_plain (T3, 2026-12-03): the rebuilt hubs keep their own vetted
+       markdown tables (prices checked against the article price, complaint
+       counts from snapshots), so the front-matter compare table is not swapped in. */}}
+  {{ if and .Params.hub $hubPages (not .Params.hub_plain) }}
     {{ $cmp := partial "hub_compare.html" (dict "pages" $hubPages "site" .Site) }}
     {{ $patTable := `(?s)<div class="table-scroll">.*?</table>\s*</div>` }}
     {{ if and $cmp (findRE $patTable $content 1) }}

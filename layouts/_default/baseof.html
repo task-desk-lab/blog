@@ -1018,6 +1018,16 @@
         try { url = new URL(href); } catch (_) { return; }
         if (url.hostname === host) return;
         var domain = url.hostname.replace(/^www\./, '');
+        if (a.hasAttribute('data-furusato')) {
+          /* T6: hometown-tax gift links are tracked apart from affiliate_click
+             so they never count toward the north-star metric. */
+          gtag('event', 'furusato_click', {
+            link_domain: domain,
+            link_url: href,
+            page_path: location.pathname
+          });
+          return;
+        }
         var network = 'other';
         if (/(^|\.)rakuten\.co\.jp$/.test(url.hostname) || /(^|\.)afl\.rakuten\.co\.jp$/.test(url.hostname)) network = 'rakuten';
         else if (/(^|\.)amazon\.co\.jp$/.test(url.hostname) || /(^|\.)amzn\.to$/.test(url.hostname)) network = 'amazon';

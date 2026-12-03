@@ -123,6 +123,15 @@
       {{ partial "affiliate_cta.html" (dict
            "rakuten" $rk "amazon" $az "primary" true
            "rakutenLabel" $rkLabel "amazonLabel" $azLabel) }}
+      {{/* T6 (plan 2026-12-03): one extra CTA line for articles whose exact
+           model is a Rakuten Furusato Nozei return gift (data/furusato.json).
+           Clicks go to GA4 as furusato_click, never affiliate_click (baseof).
+           Off from 2027-01-01 JST twice over: not rendered by builds after
+           that, and hidden client-side on already-built pages. */}}
+      {{ with index (default dict .Site.Data.furusato) (default "" .Params.slug) }}{{ if lt now.Unix (time "2027-01-01T00:00:00+09:00").Unix }}
+      <div class="card-cta-note furusato-note" data-until="2027-01-01T00:00:00+09:00"><a href="{{ .url }}" data-furusato="1" rel="nofollow sponsored" target="_blank">ふるさと納税で選ぶ（12/31まで）</a>：{{ .municipality }}の返礼品に同じ製品（{{ .model }}）がある（{{ .fetched }}確認）</div>
+      <script>(function(){var e=document.currentScript.previousElementSibling;if(e&&Date.now()>=Date.parse(e.getAttribute('data-until')))e.remove();})();</script>
+      {{ end }}{{ end }}
       {{ $live2 := index .Site.Data.rakuten_live (default "" .Params.slug) }}
       {{ if and $live2 $live2.min_price }}<div class="card-cta-note">最安値は{{ $live2.updated }}に楽天市場APIから自動取得。在庫・ポイントは出品ページで確認できる</div>
       {{ else if .Params.price_display }}<div class="card-cta-note">価格・在庫は{{ .Lastmod.Format "2006年1月" }}時点の楽天出品。最新はストアで確認できる</div>{{ else }}<div class="card-cta-note">価格・在庫は各ストアで確認できる</div>{{ end }}

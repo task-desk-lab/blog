@@ -1,0 +1,48 @@
+{{/* T2 (plan 2026-12-03) comparison box, placed right under the 3-line conclusion
+     of the 10 treated articles (tools/t2_groups_20261203.json). It is the only
+     place the T2 change adds CTAs. ctx: page. Data = front matter compare_box:
+       compare_box:
+         reason: "同価格帯で『途切れる』の不満が少ない順"   # one line, required
+         date: "2026-12-14"                                # price/snapshot check date
+         items:                                            # 2-3 rows incl. >=1 same price band
+           - slug: "jabra-speak2-75"
+             price: 19250              # Rakuten new-item min price (T0 clean), yen
+             band: true                # within +-50% of this article's price
+             complaints: [["接続・認識", 3], ["音質・聞こえ方", 2]]   # from a complete snapshot, else []
+             low: 4                    # ★3-or-lower reviews in the snapshot
+             n: 23                     # stored reviews (= Rakuten total)
+     Every number comes from tools/t2_compare_box.py (snapshots + rakuten_live);
+     nothing is typed by hand. */}}
+{{ with .Params.compare_box }}
+{{ $box := . }}
+{{ $hasBand := false }}{{ range .items }}{{ if .band }}{{ $hasBand = true }}{{ end }}{{ end }}
+{{ if and .reason $hasBand (ge (len .items) 2) }}
+<div class="alt-strip compare-box">
+  <div class="alt-strip-head">買うならこれも比べたい（{{ .reason }}）</div>
+  <div class="alt-strip-grid">
+    {{ range .items }}
+    {{ $it := . }}
+    {{ with $.Site.GetPage (printf "/reviews/%s" .slug) }}
+    {{ $p := . }}
+    <div class="alt-item">
+      {{ with .Params.product_image }}<a href="{{ $p.Permalink }}" class="alt-thumb" tabindex="-1" aria-hidden="true"><img src="{{ . | absURL }}" alt="" loading="lazy"></a>{{ end }}
+      <div class="alt-body">
+        <a href="{{ .Permalink }}" class="alt-name">{{ .Params.product_name }}</a>
+        <div class="alt-meta">
+          {{ with $it.price }}<span class="alt-price">楽天 新品 {{ lang.FormatNumberCustom 0 . }}円（{{ $box.date }}取得）</span>{{ end }}
+          {{ if $it.band }}<span class="alt-reviews">同価格帯</span>{{ end }}
+          {{ if $it.complaints }}<span class="alt-reviews">★3以下で多い不満: {{ range $i, $c := $it.complaints }}{{ if $i }}・{{ end }}{{ index $c 0 }} {{ index $c 1 }}件{{ end }}（楽天レビュー{{ $it.n }}件中★3以下{{ $it.low }}件）</span>
+          {{ else if $it.n }}<span class="alt-reviews">★3以下で2件以上重なる不満なし（楽天レビュー{{ $it.n }}件中★3以下{{ $it.low }}件）</span>{{ end }}
+        </div>
+        <div class="alt-links">
+          <a href="{{ .Permalink }}" class="alt-read">口コミ調査を読む</a>
+          {{ with .Params.rakuten_url }}<a href="{{ . }}" class="alt-buy" rel="nofollow sponsored" target="_blank">楽天で見る</a>{{ end }}
+        </div>
+      </div>
+    </div>
+    {{ end }}
+    {{ end }}
+  </div>
+</div>
+{{ end }}
+{{ end }}

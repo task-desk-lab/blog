@@ -1,0 +1,260 @@
+{
+ "pfu-scansnap-ix100": {
+  "status": "no same-band candidate (box not shown)",
+  "my_price": 22940,
+  "compare_box": {
+   "reason": "同じカテゴリの候補を、同価格帯を先に、楽天の新品最安値の安い順で並べた",
+   "date": "2026-12-03",
+   "items": [
+    {
+     "slug": "pfu-scansnap-ix1300",
+     "price": 31580,
+     "band": true,
+     "complaints": [],
+     "low": null,
+     "n": null
+    }
+   ]
+  }
+ },
+ "pfu-scansnap-ix1300": {
+  "status": "no same-band candidate (box not shown)",
+  "my_price": 31580,
+  "compare_box": {
+   "reason": "同じカテゴリの候補を、同価格帯を先に、楽天の新品最安値の安い順で並べた",
+   "date": "2026-12-03",
+   "items": [
+    {
+     "slug": "pfu-scansnap-ix100",
+     "price": 22940,
+     "band": true,
+     "complaints": [],
+     "low": null,
+     "n": null
+    }
+   ]
+  }
+ },
+ "jabra-speak2-75": {
+  "status": "no same-band candidate (box not shown)",
+  "my_price": 33898.0,
+  "compare_box": {
+   "reason": "同じカテゴリの候補を、同価格帯を先に、楽天の新品最安値の安い順で並べた",
+   "date": "2026-12-03",
+   "items": [
+    {
+     "slug": "jabra-speak2-55",
+     "price": 19250,
+     "band": true,
+     "complaints": [],
+     "low": 0,
+     "n": 23
+    }
+   ]
+  }
+ },
+ "日立-空気清浄機": {
+  "status": "no same-band candidate (box not shown)",
+  "my_price": null,
+  "compare_box": {
+   "reason": "同じカテゴリの候補を、同価格帯を先に、楽天の新品最安値の安い順で並べた",
+   "date": "2026-12-03",
+   "items": [
+    {
+     "slug": "dyson-purifier-cool",
+     "price": 79000,
+     "band": false,
+     "complaints": [],
+     "low": 4,
+     "n": 25
+    },
+    {
+     "slug": "dyson-purifier-humidify+cool",
+     "price": 54800,
+     "band": false,
+     "complaints": [
+      [
+       "初期不良・故障",
+       2
+      ]
+     ],
+     "low": 4,
+     "n": 22
+    },
+    {
+     "slug": "シャープ-プラズマクラスター-空気清浄機",
+     "price": 28100,
+     "band": false,
+     "complaints": [],
+     "low": null,
+     "n": null
+    }
+   ]
+  }
+ },
+ "apple-ipad-air": {
+  "status": "no same-band candidate (box not shown)",
+  "my_price": 74800,
+  "compare_box": {
+   "reason": "同じカテゴリの候補を、同価格帯を先に、楽天の新品最安値の安い順で並べた",
+   "date": "2026-12-03",
+   "items": [
+    {
+     "slug": "ipad-pro-11インチ",
+     "price": 188980,
+     "band": false,
+     "complaints": [],
+     "low": null,
+     "n": null
+    }
+   ]
+  }
+ },
+ "levoit-core-mini": {
+  "status": "no same-band candidate (box not shown)",
+  "my_price": 7980,
+  "compare_box": {
+   "reason": "同じカテゴリの候補を、同価格帯を先に、楽天の新品最安値の安い順で並べた",
+   "date": "2026-12-03",
+   "items": [
+    {
+     "slug": "dyson-purifier-cool",
+     "price": 79000,
+     "band": false,
+     "complaints": [],
+     "low": 4,
+     "n": 25
+    },
+    {
+     "slug": "dyson-purifier-humidify+cool",
+     "price": 54800,
+     "band": false,
+     "complaints": [
+      [
+       "初期不良・故障",
+       2
+      ]
+     ],
+     "low": 4,
+     "n": 22
+    },
+    {
+     "slug": "シャープ-プラズマクラスター-空気清浄機",
+     "price": 28100,
+     "band": false,
+     "complaints": [],
+     "low": null,
+     "n": null
+    }
+   ]
+  }
+ },
+ "jbl-flip6": {
+  "status": "ok",
+  "my_price": 12500,
+  "compare_box": {
+   "reason": "同じカテゴリの候補を、同価格帯を先に、楽天の新品最安値の安い順で並べた",
+   "date": "2026-12-03",
+   "items": [
+    {
+     "slug": "sony-srs-xb100",
+     "price": 6800,
+     "band": true,
+     "complaints": [
+      [
+       "音質・聞こえ方",
+       2
+      ]
+     ],
+     "low": 3,
+     "n": 17
+    },
+    {
+     "slug": "bose-soundlink-flex",
+     "price": 17020,
+     "band": true,
+     "complaints": [],
+     "low": 0,
+     "n": 15
+    },
+    {
+     "slug": "marshall-acton-ii-bluetooth",
+     "price": 30000,
+     "band": false,
+     "complaints": [],
+     "low": null,
+     "n": null
+    }
+   ]
+  }
+ },
+ "jabra-speak2-55": {
+  "status": "no same-band candidate (box not shown)",
+  "my_price": 19250,
+  "compare_box": {
+   "reason": "同じカテゴリの候補を、同価格帯を先に、楽天の新品最安値の安い順で並べた",
+   "date": "2026-12-03",
+   "items": []
+  }
+ },
+ "garmin-lily": {
+  "status": "ok",
+  "my_price": 35980,
+  "compare_box": {
+   "reason": "同じカテゴリの候補を、同価格帯を先に、楽天の新品最安値の安い順で並べた",
+   "date": "2026-12-03",
+   "items": [
+    {
+     "slug": "amazfit-balance",
+     "price": 34900,
+     "band": true,
+     "complaints": [],
+     "low": 3,
+     "n": 43
+    },
+    {
+     "slug": "garmin-forerunner-165",
+     "price": 39800,
+     "band": true,
+     "complaints": [],
+     "low": 0,
+     "n": 20
+    },
+    {
+     "slug": "apple-watch-series-11",
+     "price": 74980,
+     "band": false,
+     "complaints": [],
+     "low": null,
+     "n": null
+    }
+   ]
+  }
+ },
+ "ipad-mini-第6世代": {
+  "status": "no same-band candidate (box not shown)",
+  "my_price": null,
+  "compare_box": {
+   "reason": "同じカテゴリの候補を、同価格帯を先に、楽天の新品最安値の安い順で並べた",
+   "date": "2026-12-03",
+   "items": [
+    {
+     "slug": "ipad-pro-11インチ",
+     "price": 188980,
+     "band": false,
+     "complaints": [],
+     "low": null,
+     "n": null
+    },
+    {
+     "slug": "apple-ipad-air",
+     "price": 74800,
+     "band": false,
+     "complaints": [],
+     "low": null,
+     "n": null
+    }
+   ]
+  }
+ }
+}

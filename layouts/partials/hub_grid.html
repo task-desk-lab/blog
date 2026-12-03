@@ -10,6 +10,11 @@
     {{ with .Params.product_image }}<a href="{{ $.site.BaseURL }}{{ strings.TrimPrefix "/" $.Permalink }}" class="hub-thumb" tabindex="-1" aria-hidden="true"><img src="{{ . | absURL }}" alt="" loading="lazy"></a>{{ end }}
     <div class="hub-body">
       <a href="{{ .Permalink }}" class="hub-name">{{ .Params.product_name }}</a>
+      {{ if $.plain }}
+      {{/* T3 plain hubs: show the snapshot-based note instead of the spoke's
+           slogan, and no live price (the hub body table carries vetted prices). */}}
+      {{ with index (default dict $.notes) .Params.slug }}<div class="hub-verdict">{{ . }}</div>{{ end }}
+      {{ else }}
       {{ with .Params.verdict }}<div class="hub-verdict">{{ . }}</div>{{ end }}
       <div class="hub-meta">
         {{ $dc := partial "rk_clean.html" $d }}
@@ -18,6 +23,7 @@
         {{ if partial "rating_ok.html" . }}<span>★{{ .Params.rating }}</span>{{ else }}{{ with .Params.review_count }}<span>楽天レビュー{{ . }}件</span>{{ end }}{{ end }}
         {{ with .Params.total_reviews }}<span>集合知{{ . }}件</span>{{ end }}
       </div>
+      {{ end }}
       <div class="hub-links">
         <a href="{{ .Permalink }}" class="hub-read">口コミ調査を読む</a>
         {{ with .Params.rakuten_url }}<a href="{{ . }}" class="hub-buy" rel="nofollow sponsored" target="_blank">楽天で最新価格を見る</a>{{ end }}

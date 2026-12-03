@@ -1,96 +1,99 @@
 ---
-title: "ノートPCおすすめ6選｜口コミ計12,710件で選ぶ失敗しない選び方【2026】"
-description: "ノートPCの定番6商品を口コミ計12,710件の集合知で比較。用途別の「迷ったらこれ」、後悔しない選び方の3軸、商品ごとの要点と向く人を正直にまとめました。"
+title: "ノートPCおすすめ・選び方｜楽天レビューの不満で比べる7商品【2026】"
+description: "ノートPCの候補7商品を、楽天レビュー（★3以下）で多い不満のカテゴリと件数、楽天の新品最安値で比べました。用途別の結論と、各商品の口コミ調査へのリンクつき。"
 date: 2026-09-06T09:50:26+09:00
-lastmod: 2026-09-06T09:50:26+09:00
+lastmod: "2026-12-03"
 slug: "ノートpc-おすすめ"
 categories: ["ノートPC"]
-tags: ["ノートPC", "集合知", "比較", "おすすめ", "口コミ"]
-verdict: "用途で決めればノートPC選びは外さない"
-product_name: "ノートPC おすすめ6選"
+tags: ["ノートPC", "集合知", "比較", "おすすめ"]
+verdict: "避けたい不満と予算から選ぶ"
+product_name: "ノートPC おすすめ7選"
 hub: true
-hub_items: ["apple-macbook-air-13インチ", "apple-macbook-pro-14インチ", "lenovo-thinkpad-x1-carbon", "asus-vivobook-16", "hp-pavilion-15", "dell-xps-13-plus"]
+hub_plain: true
+hub_items: ["apple-macbook-air-13インチ", "apple-macbook-pro-14インチ", "lenovo-thinkpad-x1-carbon", "asus-vivobook-16", "hp-pavilion-15", "dell-xps-13-plus", "lenovo-thinkpad-x1-carbon-gen-14"]
+hub_notes:
+  "apple-macbook-air-13インチ": "楽天レビューの保存データが足りないため、不満の件数は出していない"
+  "apple-macbook-pro-14インチ": "楽天レビューの保存データが足りないため、不満の件数は出していない"
+  "lenovo-thinkpad-x1-carbon": "楽天レビューの保存データが足りないため、不満の件数は出していない"
+  "asus-vivobook-16": "★3以下のレビューで2件以上重なる不満はなかった（楽天レビュー10件中★3以下0件）"
+  "hp-pavilion-15": "楽天レビューの保存データが足りないため、不満の件数は出していない"
+  "dell-xps-13-plus": "楽天レビューの保存データが足りないため、不満の件数は出していない"
+  "lenovo-thinkpad-x1-carbon-gen-14": "楽天レビューの保存データが足りないため、不満の件数は出していない"
 rakuten_url: ""
 amazon_url: ""
 product_image: ""
 price_jpy: 0
-total_reviews: "12,710"
-keywords: ["ノートPC おすすめ", "ノートPC 比較", "ノートPC 選び方", "ノートPC 後悔", "ノートPC 口コミ", "Apple MacBook Air 13インチ", "Apple MacBook Pro 14インチ", "Lenovo ThinkPad X1 Carbon", "ASUS VivoBook 16"]
+keywords: ["ノートPC おすすめ", "ノートPC 比較", "ノートPC 選び方", "Apple MacBook Air 13インチ", "Apple MacBook Pro 14インチ", "Lenovo ThinkPad X1 Carbon", "ASUS VivoBook 16", "HP Pavilion 15", "Dell XPS 13 Plus", "Lenovo ThinkPad X1 Carbon Gen 14"]
 ---
-## 結論｜用途別にこの6本から選ぶ
+**集計・確認: タスク／最終確認日 2026-12-03**
 
-外出先メインで作業するなら、静音性とバッテリー持ちで評価が高いApple MacBook Air 13インチ。動画編集やプログラミングを本業にするならApple MacBook Pro 14インチ、外回りが多く軽さを最優先するならLenovo ThinkPad X1 Carbonが候補になる。在宅メインでコストを抑えたいならHP Pavilion 15とASUS VivoBook 16も検討する価値がある。
+## 結論｜ノートPCは「避けたい不満」と予算で選ぶ
 
-## ノートPC6本の比較表
+- 候補は7商品。価格を確認できた2商品の楽天の新品最安値は104,520円（ASUS VivoBook 16）から269,980円（Lenovo ThinkPad X1 Carbon Gen 14）まで（2026-12-03取得）。
+- うち1商品は、保存した楽天レビューのうち★3以下のものを不満のカテゴリ別に数えた。どの不満が多いかは商品ごとに違う。
+- まず下の「選び方」で自分が避けたい不満を決め、商品ごとの要点と個別の口コミ調査で確かめてほしい。
 
-| 商品名 | 価格目安 | 楽天評価 | 口コミ総数 | 一言結論 | 向く人 |
-|---|---|---|---|---|---|
-| Apple MacBook Air 13インチ | 99,800円 | ★4.63 | 6,070件 | ファンレスなのに一日中静かに動き続ける | 外出先での作業が中心の学生・営業職 |
-| Apple MacBook Pro 14インチ | 159,800円 | ★4.88 | 3,290件 | 電源切ってもファンが回らない静けさ | 動画編集を本業にしているクリエイター |
-| Lenovo ThinkPad X1 Carbon | 50,990円 | ★4.7 | 1,255件 | 膝の上で1日打っても疲れない軽さ | 外回り・出張が多いビジネスパーソン |
-| ASUS VivoBook 16 | 159,800円 | ★4.8 | 1,065件 | 大画面で作業効率が跳ね上がる | 自宅でじっくり作業する在宅ワーカー・フリーランス |
-| HP Pavilion 15 | 11,000円 | ★4.71 | 558件 | この価格でこの快適さは裏切らない | 自宅メインの学生・在宅ワーカー |
-| Dell XPS 13 Plus | 不明 | — | 472件 | 持ち歩くだけで仕事が速く見える | 外出先でのプレゼンや商談が多いビジネスパーソン |
+## ノートPCの候補7商品
 
-## ノートPC選びで後悔しない3つの軸
+| 商品 | 楽天の新品最安値 | 個別の口コミ調査 |
+|---|---|---|
+| Apple MacBook Air 13インチ | — | [Apple MacBook Air 13インチの口コミ調査](/reviews/apple-macbook-air-13インチ/) |
+| Apple MacBook Pro 14インチ | — | [Apple MacBook Pro 14インチの口コミ調査](/reviews/apple-macbook-pro-14インチ/) |
+| Lenovo ThinkPad X1 Carbon | — | [Lenovo ThinkPad X1 Carbonの口コミ調査](/reviews/lenovo-thinkpad-x1-carbon/) |
+| ASUS VivoBook 16 | 104,520円（2026-12-03） | [ASUS VivoBook 16の口コミ調査](/reviews/asus-vivobook-16/) |
+| HP Pavilion 15 | — | [HP Pavilion 15の口コミ調査](/reviews/hp-pavilion-15/) |
+| Dell XPS 13 Plus | — | [Dell XPS 13 Plusの口コミ調査](/reviews/dell-xps-13-plus/) |
+| Lenovo ThinkPad X1 Carbon Gen 14 | 269,980円（2026-12-03） | [Lenovo ThinkPad X1 Carbon Gen 14の口コミ調査](/reviews/lenovo-thinkpad-x1-carbon-gen-14/) |
 
-**軸1：拡張性を確認したか**
-Apple MacBook Air 13インチではメモリとストレージの増設ができない点、Lenovo ThinkPad X1 Carbonでもメモリ増設ができないモデルが存在する点が挙がっている。後から容量を足せない前提で、購入時の構成を決める必要がある。
+## 選び方｜レビューで多い不満から逆算する
 
-**軸2：バッテリー実働時間を公称値で判断していないか**
-HP Pavilion 15では公称8時間から実際は4〜5時間に落ちる仕様が指摘されており、Dell XPS 13Plusでもバッテリー実働の短さが購入後の後悔を招きやすいという結論が出ている。持ち運び前提なら公称値をそのまま信じない姿勢が要る。
+| 商品 | ★3以下のレビューで多い不満（件数） | ★3以下の件数 / 保存した件数 | 取得日 |
+|---|---|---|---|
+| ASUS VivoBook 16 | 該当なし（2件以上重なるカテゴリがない） | 0 / 10 | 2026-08-26 |
 
-**軸3：ポート・周辺機器への追加投資を許容できるか**
-Apple MacBook Air 13インチ、Apple MacBook Pro 14インチともにUSB-Cポート中心で変換アダプタやハブが必須になる点が挙がっている。Dell XPS 13Plusでもポート拡張に追加投資したくない人は後悔する人として挙がっており、周辺機器代を見込んでおくかどうかが分かれ目になる。
 
 ## 商品ごとの要点
 
 ### Apple MacBook Air 13インチ
-ファンレスなのに一日中静かに動き続け、バッテリーも一日持つため外出先での作業メインなら快適に使える。外出先での作業が中心の学生・営業職に向く。一方でメモリとストレージの増設ができない点は購入前に確認したい。
-[Apple MacBook Air 13インチの口コミ調査を読む](/reviews/apple-macbook-air-13インチ/)
+
+- レビューで多い不満: 楽天レビューの保存データが足りないため、件数は出していない
+- 詳しくは[Apple MacBook Air 13インチの口コミ調査](/reviews/apple-macbook-air-13インチ/)で確かめてほしい。
 
 ### Apple MacBook Pro 14インチ
-M4チップとXDRディスプレイの組み合わせで、動画編集やプログラミング環境として実力派。動画編集を本業にしているクリエイターに向く。ただし価格の高さが最大の障壁として挙がっている。
-[Apple MacBook Pro 14インチの口コミ調査を読む](/reviews/apple-macbook-pro-14インチ/)
+
+- レビューで多い不満: 楽天レビューの保存データが足りないため、件数は出していない
+- 詳しくは[Apple MacBook Pro 14インチの口コミ調査](/reviews/apple-macbook-pro-14インチ/)で確かめてほしい。
 
 ### Lenovo ThinkPad X1 Carbon
-1.1kg台の軽さと打ちやすいキーボードが評価されており、外回り・出張が多いビジネスパーソンに向く。ただし価格が高く、セール待ちが購入の前提になる点が挙がっている。
-[Lenovo ThinkPad X1 Carbonの口コミ調査を読む](/reviews/lenovo-thinkpad-x1-carbon/)
+
+- レビューで多い不満: 楽天レビューの保存データが足りないため、件数は出していない
+- 詳しくは[Lenovo ThinkPad X1 Carbonの口コミ調査](/reviews/lenovo-thinkpad-x1-carbon/)で確かめてほしい。
 
 ### ASUS VivoBook 16
-16型の大画面と価格のバランスが特徴で、自宅でじっくり作業する在宅ワーカー・フリーランスに向く。ただし16型の大きさが持ち運びに不向きな点が挙がっている。
-[ASUS VivoBook 16の口コミ調査を読む](/reviews/asus-vivobook-16/)
+
+- 楽天の新品最安値: 104,520円（2026-12-03取得、中古・アウトレットを除く）
+- ★3以下のレビューで多い不満: 2件以上重なるカテゴリはなかった（保存した楽天レビュー10件のうち★3以下は0件、2026-08-26取得）
+- 詳しくは[ASUS VivoBook 16の口コミ調査](/reviews/asus-vivobook-16/)で確かめてほしい。
 
 ### HP Pavilion 15
-自宅利用なら十分という結論が出ており、この性能と画面で低価格な点が評価されている。自宅メインの学生・在宅ワーカーに向く。ただしバッテリー持ちの短さが最大の落とし穴として挙がっている。
-[HP Pavilion 15の口コミ調査を読む](/reviews/hp-pavilion-15/)
+
+- レビューで多い不満: 楽天レビューの保存データが足りないため、件数は出していない
+- 詳しくは[HP Pavilion 15の口コミ調査](/reviews/hp-pavilion-15/)で確かめてほしい。
 
 ### Dell XPS 13 Plus
-持ち歩くだけで仕事が速く見える超薄型で、有機ELディスプレイと剛性感が評価されている。外出先でのプレゼンや商談が多いビジネスパーソンに向く。ただし静電式タッチバーの誤操作が購入後の後悔を招きやすいという指摘がある。
-[Dell XPS 13 Plusの口コミ調査を読む](/reviews/dell-xps-13-plus/)
 
-## タイプ別の選び方
+- レビューで多い不満: 楽天レビューの保存データが足りないため、件数は出していない
+- 詳しくは[Dell XPS 13 Plusの口コミ調査](/reviews/dell-xps-13-plus/)で確かめてほしい。
 
-- **予算を最優先したい人**：HP Pavilion 15。コストを重視する人に向く一方、バッテリー持ちの短さは事前に許容しておきたい。
-- **外出先での作業が中心の人**：Apple MacBook Air 13インチ。バッテリーの持ちと静音性を重視するなら候補になる。
-- **動画編集やプログラミングを本業にする人**：Apple MacBook Pro 14インチ。予算に無理をしない範囲での購入が前提になる。
-- **軽さとキーボード操作性を最優先する人**：Lenovo ThinkPad X1 Carbon。出張・外回りの頻度が高いほど向く。
-- **大画面での在宅作業を重視する人**：ASUS VivoBook 16。持ち運びをしない前提であれば検討できる。
-- **薄型・デザイン性と外出先での見え方を重視する人**：Dell XPS 13 Plus。ポート拡張への追加投資を許容できるかがポイントになる。
+### Lenovo ThinkPad X1 Carbon Gen 14
 
-## よくある質問
+- 楽天の新品最安値: 269,980円（2026-12-03取得、中古・アウトレットを除く）
+- レビューで多い不満: 楽天レビューの保存データが足りないため、件数は出していない
+- 詳しくは[Lenovo ThinkPad X1 Carbon Gen 14の口コミ調査](/reviews/lenovo-thinkpad-x1-carbon-gen-14/)で確かめてほしい。
 
-**Q1. 一番価格が安いのはどれ？**
-データ上ではHP Pavilion 15が11,000円で最も安い。逆にApple MacBook Pro 14インチとASUS VivoBook 16は159,800円で価格帯が高い側になる。
+## 用途別の結論
 
-**Q2. 口コミ総数が多いのはどれ？**
-Apple MacBook Air 13インチが6,070件と最多で、次いでApple MacBook Pro 14インチが3,290件。Dell XPS 13 Plusは472件と比較的少ない。
+- **予算を抑えたい**: ASUS VivoBook 16（価格を確認できた2商品の中で新品最安値が一番低い 104,520円、2026-12-03取得）。[口コミ調査を読む](/reviews/asus-vivobook-16/)
+- 迷ったら、上の表で予算に合う商品を選び、個別の口コミ調査で不満の原文を読んでから決めるのが確実だ。
 
-**Q3. 外出先での持ち運びを重視するならどれが向く？**
-Apple MacBook Air 13インチ、Lenovo ThinkPad X1 Carbon、Dell XPS 13 Plusが持ち運び前提の用途に挙がっている。一方でASUS VivoBook 16とHP Pavilion 15は自宅利用向けとして挙がっている。
-
-## まとめ
-
-6本を並べると、外出先メインならApple勢とThinkPad、在宅メインならVivoBookとPavilionという住み分けが見えてくる。ただしどの商品にも拡張性やバッテリー実働、ポート周りの制約が挙がっているため、比較表と失敗パターンを照らし合わせてから単品記事で詳細を確認するのが後悔しない近道だ。気になった1本があれば、上のリンクから口コミ調査を読んでみてほしい。
-
-また明日、集合知で会おう。
+> **集計の方法**: 対象=楽天市場の各商品ページのレビュー（他サイトの口コミは入れていない）／取得経路=楽天の商品レビューページ／抽出=商品ページのレビューを全件保存できた商品だけ（一部しか保存できなかった商品と、10件未満の商品は件数を出していない）／分類=★3以下のレビューの文を、カテゴリごとのキーワード一致で振り分け（配送・店舗対応の文と、前に使っていた製品の話は除外）。1件が複数のカテゴリに入ることがある。2件以上重なったカテゴリだけを載せた／価格=楽天市場APIの新品の最安値（中古・アウトレットと、中央値から±50%を超える出品を除く）／取得日=各行に記載。

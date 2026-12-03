@@ -11,7 +11,7 @@
 {{ $rows := slice }}
 {{ range .pages }}
   {{ $d := index $live (default "" .Params.slug) }}
-  {{ $hasPrice := or (and $d $d.min_price) .Params.price_display }}
+  {{ $hasPrice := or (partial "rk_clean.html" $d).min .Params.price_display }}
   {{ if and .Params.product_image .Params.product_name $hasPrice }}
     {{ $rows = $rows | append (dict "page" . "live" $d) }}
   {{ end }}
@@ -36,12 +36,13 @@
             <span class="cmp-rank mono">{{ printf "%02d" (add $i 1) }}</span>
             <a href="{{ $p.Permalink }}" class="cmp-thumb" tabindex="-1" aria-hidden="true"><img src="{{ $p.Params.product_image | absURL }}" alt="" loading="lazy" width="72" height="72"></a>
             <a href="{{ $p.Permalink }}" class="cmp-name">{{ $p.Params.product_name }}</a>
-            {{ if gt (float (default 0 $p.Params.rating)) 0 }}<span class="cmp-stars">★{{ $p.Params.rating }}<i>楽天{{ $p.Params.review_count }}件</i></span>{{ end }}
+            {{ if partial "rating_ok.html" $p }}<span class="cmp-stars">★{{ $p.Params.rating }}<i>楽天{{ $p.Params.review_count }}件</i></span>{{ else }}{{ with $p.Params.review_count }}<span class="cmp-ki mono">楽天レビュー {{ . }}件</span>{{ end }}{{ end }}
             {{ with $p.Params.total_reviews }}<span class="cmp-ki mono">集合知 {{ . }}件</span>{{ end }}
           </td>
           <td class="c-price">
-            {{ if and $d $d.min_price }}
-            <span class="cmp-price mono">{{ lang.FormatNumberCustom 0 $d.min_price }}円〜</span>
+            {{ $dc := partial "rk_clean.html" $d }}
+            {{ if $dc.min }}
+            <span class="cmp-price mono">{{ lang.FormatNumberCustom 0 $dc.min }}円〜</span>
             <span class="cmp-price-note">{{ $d.updated }} 自動取得</span>
             {{ else }}
             <span class="cmp-price mono">{{ $p.Params.price_display }}</span>
@@ -62,6 +63,6 @@
     </table>
   </div>
   <div class="cmp-hint mono">→ 横にスクロールで全項目</div>
-  <div class="cmp-note">最安値は楽天市場APIから毎晩自動取得した掲載時点の価格。★は楽天レビュー平均、集合知件数は横断集約した口コミ総数</div>
+  <div class="cmp-note">最安値は楽天市場APIから毎晩自動取得した新品の価格（中古・アウトレットを除く）。★は楽天レビュー平均（10件以上のときだけ表示）、集合知件数は参考値で本文の分類件数とは別</div>
 </div>
 {{ end }}

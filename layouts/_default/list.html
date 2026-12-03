@@ -5,7 +5,7 @@
     <h2>{{ .Title | default "記事一覧" }}</h2>
     <div class="article-grid">
       {{ range $i, $p := .Pages.ByDate.Reverse }}
-      {{ $rating := .Params.rating | default 0 }}
+      {{ $rating := 0 }}{{ if partial "rating_ok.html" . }}{{ $rating = .Params.rating }}{{ end }}
       {{ $sat := 0 }}
       {{ if $rating }}{{ $sat = mul (div $rating 5.0) 100 }}{{ end }}
       {{ $satInt := int $sat }}
@@ -29,7 +29,7 @@
               </div>
             </div>
             {{ end }}
-            {{ with .Params.total_reviews }}<div class="reviews">口コミ <b>{{ . }}</b> 件を分析</div>{{ end }}
+            {{ with .Params.total_reviews }}<div class="reviews">集合知 <b>{{ . }}</b> 件</div>{{ end }}
           </div>
         </a>
       </article>

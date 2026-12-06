@@ -17,8 +17,8 @@
         <a href="{{ .Permalink }}" class="alt-name">{{ .Params.product_name }}</a>
         <div class="alt-meta">
           {{ with .Params.price_display }}<span class="alt-price">{{ . }}</span>{{ end }}
-          {{ with .Params.rating }}<span class="alt-rating">★{{ . }}</span>{{ end }}
-          {{ with .Params.total_reviews }}<span class="alt-reviews">口コミ{{ . }}件</span>{{ end }}
+          {{ if partial "rating_ok.html" . }}<span class="alt-rating">★{{ .Params.rating }}</span>{{ else }}{{ with .Params.review_count }}<span class="alt-reviews">楽天レビュー{{ . }}件</span>{{ end }}{{ end }}
+          {{ with .Params.total_reviews }}<span class="alt-reviews">集合知{{ . }}件</span>{{ end }}
         </div>
         <div class="alt-links">
           <a href="{{ .Permalink }}" class="alt-read">口コミ調査を読む</a>

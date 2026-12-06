@@ -17,10 +17,11 @@
       {{ else }}
       {{ with .Params.verdict }}<div class="hub-verdict">{{ . }}</div>{{ end }}
       <div class="hub-meta">
-        {{ if and $d $d.min_price }}<span class="hub-price">{{ lang.FormatNumberCustom 0 $d.min_price }}円〜</span><span class="hub-price-note">楽天最安 {{ $d.updated }}</span>
+        {{ $dc := partial "rk_clean.html" $d }}
+        {{ if $dc.min }}<span class="hub-price">{{ lang.FormatNumberCustom 0 $dc.min }}円〜</span><span class="hub-price-note">楽天最安 {{ $d.updated }}</span>
         {{ else }}{{ with .Params.price_display }}<span class="hub-price">{{ . }}</span>{{ end }}{{ end }}
-        {{ with .Params.rating }}<span>★{{ . }}</span>{{ end }}
-        {{ with .Params.total_reviews }}<span>口コミ{{ . }}件</span>{{ end }}
+        {{ if partial "rating_ok.html" . }}<span>★{{ .Params.rating }}</span>{{ else }}{{ with .Params.review_count }}<span>楽天レビュー{{ . }}件</span>{{ end }}{{ end }}
+        {{ with .Params.total_reviews }}<span>集合知{{ . }}件</span>{{ end }}
       </div>
       {{ end }}
       <div class="hub-links">

@@ -1,0 +1,6 @@
+{{/* T0 (plan 2026-12-03): a star rating is shown only when it rests on at
+     least 10 Rakuten reviews (front-matter review_count). Below that, callers
+     print "楽天レビュー N件" without stars. ctx: page. Returns bool. */}}
+{{ $r := float (default 0 .Params.rating) }}
+{{ $n := int (default 0 .Params.review_count) }}
+{{ return (and (gt $r 0) (ge $n 10)) }}

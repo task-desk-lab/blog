@@ -1,0 +1,25 @@
+{{/* T0 (plan 2026-12-03): price figures for display. ctx: a rakuten_live entry
+     (or nil). Prefers the generator's "clean" block (used/outlet listings and
+     prices outside median +-50% removed, short-video-factory rakuten_live.py).
+     Entries written before that block existed fall back to the legacy fields
+     with used/outlet rows dropped from the shop list and the minimum.
+     Returns dict: min, max, shops, top, review_total, review_avg, clean(bool),
+     same_min (legacy min == displayed min, i.e. the price history is comparable). */}}
+{{ $d := . }}
+{{ $out := dict "min" nil }}
+{{ if and $d $d.min_price }}
+  {{ with $d.clean }}
+    {{ if .min_price }}
+      {{ $out = dict "min" .min_price "max" .max_price "shops" .shops "top" .top "review_total" .review_total "review_avg" .review_avg "clean" true "same_min" (eq .min_price $d.min_price) }}
+    {{ end }}
+  {{ else }}
+    {{ $used := `中古|アウトレット|訳あり|訳アリ|わけあり|箱破損|箱汚れ|箱つぶれ|展示品|展示処分|再生品|整備済|リファービッシュ|リユース|未使用品|開封品|ジャンク` }}
+    {{ $top := slice }}
+    {{ range $d.top }}{{ if not (findRE $used (printf "%s %s" (default "" .name) (default "" .shop)) 1) }}{{ $top = $top | append . }}{{ end }}{{ end }}
+    {{ if $top }}
+      {{ $min := (index $top 0).price }}
+      {{ $out = dict "min" $min "max" $d.max_price "shops" $d.shops "top" $top "review_total" $d.review_total "review_avg" $d.review_avg "clean" false "same_min" (eq $min $d.min_price) }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ return $out }}

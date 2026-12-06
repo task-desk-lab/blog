@@ -89,13 +89,14 @@
       <h2 style="margin:0 0 8px 0;border:0;padding:0;">{{ .Params.product_name }}</h2>
       {{ with .Params.verdict }}<div class="verdict-line"><span>集合知の結論</span>{{ . }}</div>{{ end }}
       {{ $live := index .Site.Data.rakuten_live (default "" .Params.slug) }}
-      {{ if and $live $live.min_price }}
-      <div class="price">{{ lang.FormatNumberCustom 0 $live.min_price }}円<span class="price-sub">〜 楽天最安（{{ $live.updated }}・{{ $live.shops }}店舗）</span></div>
+      {{ $lc := partial "rk_clean.html" $live }}
+      {{ if $lc.min }}
+      <div class="price">{{ lang.FormatNumberCustom 0 $lc.min }}円<span class="price-sub">〜 楽天最安・新品（{{ $live.updated }}・{{ $lc.shops }}店舗）</span></div>
       {{ else }}
       {{ with .Params.price_display }}<div class="price">{{ . }}</div>{{ end }}
       {{ with .Params.shop_name }}<div style="color: var(--text-dim); font-size: 12px;">{{ . }}</div>{{ end }}
       {{ end }}
-      {{ with .Params.rating }}
+      {{ if partial "rating_ok.html" . }}{{ with .Params.rating }}
       {{ $pct := mul (div . 5.0) 100 }}
       <div class="rating-block">
         <span class="star-rating" role="img" aria-label="5点満点中{{ . }}点">
@@ -105,10 +106,14 @@
         <span class="rating-num mono">{{ . }}</span>
         <span class="rating-scale">/ 5.0</span>
       </div>
-      {{ end }}
+      {{ end }}{{ end }}
       <div class="knowledge-meter">
-        {{ with .Params.total_reviews }}<span class="km-item"><span class="km-dot"></span><b>{{ . }}</b>件の口コミを横断集約</span>{{ end }}
-        {{ with .Params.review_count }}<span class="km-item">★評価は楽天レビュー<b>{{ . }}</b>件が基準</span>{{ end }}
+        {{/* T0: keep the three counts apart — 集合知 (cross-listing total, reference
+             only), the Rakuten reviews behind the stars, and the n this article
+             itself classified (classified_n, set by rewrites with a method box). */}}
+        {{ with .Params.total_reviews }}<span class="km-item"><span class="km-dot"></span>集合知 <b>{{ . }}</b>件（参考）</span>{{ end }}
+        {{ with .Params.review_count }}{{ if partial "rating_ok.html" $ }}<span class="km-item">★評価は楽天レビュー<b>{{ . }}</b>件が基準</span>{{ else }}<span class="km-item">楽天レビュー<b>{{ . }}</b>件（10件未満のため★は出さない）</span>{{ end }}{{ end }}
+        {{ with .Params.classified_n }}<span class="km-item">本記事で分類した件数 n=<b>{{ . }}</b></span>{{ end }}
         <span class="km-item">最終更新 {{ .Lastmod.Format "2006.01" }}</span>
       </div>
     </div>
@@ -133,7 +138,7 @@
       <script>(function(){var e=document.currentScript.previousElementSibling;if(e&&Date.now()>=Date.parse(e.getAttribute('data-until')))e.remove();})();</script>
       {{ end }}{{ end }}
       {{ $live2 := index .Site.Data.rakuten_live (default "" .Params.slug) }}
-      {{ if and $live2 $live2.min_price }}<div class="card-cta-note">最安値は{{ $live2.updated }}に楽天市場APIから自動取得。在庫・ポイントは出品ページで確認できる</div>
+      {{ if (partial "rk_clean.html" $live2).min }}<div class="card-cta-note">最安値は{{ $live2.updated }}に楽天市場APIから自動取得。在庫・ポイントは出品ページで確認できる</div>
       {{ else if .Params.price_display }}<div class="card-cta-note">価格・在庫は{{ .Lastmod.Format "2006年1月" }}時点の楽天出品。最新はストアで確認できる</div>{{ else }}<div class="card-cta-note">価格・在庫は各ストアで確認できる</div>{{ end }}
     </div>
     {{ end }}
@@ -148,7 +153,8 @@
     {{ with .Params.best_for }}<div><dt>誰に</dt><dd>{{ . }}</dd></div>{{ end }}
     {{ with .Params.verdict }}<div><dt>理由</dt><dd>{{ . }}</dd></div>{{ end }}
     {{ $lp := index .Site.Data.rakuten_live (default "" .Params.slug) }}
-    {{ if and $lp $lp.min_price }}<div><dt>価格</dt><dd>楽天最安 {{ lang.FormatNumberCustom 0 $lp.min_price }}円〜（{{ $lp.updated }}）</dd></div>
+    {{ $lpc := partial "rk_clean.html" $lp }}
+    {{ if $lpc.min }}<div><dt>価格</dt><dd>楽天最安 {{ lang.FormatNumberCustom 0 $lpc.min }}円〜（新品・{{ $lp.updated }}）</dd></div>
     {{ else }}{{ with .Params.price_display }}<div><dt>価格</dt><dd>{{ . }}前後</dd></div>{{ end }}{{ end }}
     {{ with .Params.avoid_if }}<div><dt>見送り</dt><dd>{{ . }}</dd></div>{{ end }}
   </dl>
@@ -288,7 +294,8 @@
     <div class="sticky-cta-info">
       <div class="sticky-cta-name">{{ .Params.product_name }}</div>
       {{ $live3 := index .Site.Data.rakuten_live (default "" .Params.slug) }}
-      {{ if and $live3 $live3.min_price }}<div class="sticky-cta-price">{{ lang.FormatNumberCustom 0 $live3.min_price }}円<span>〜 楽天最安 {{ $live3.updated }}</span></div>
+      {{ $l3c := partial "rk_clean.html" $live3 }}
+      {{ if $l3c.min }}<div class="sticky-cta-price">{{ lang.FormatNumberCustom 0 $l3c.min }}円<span>〜 楽天最安 {{ $live3.updated }}</span></div>
       {{ else }}{{ with .Params.price_display }}<div class="sticky-cta-price">{{ . }}<span>〜（{{ $.Lastmod.Format "2006.01" }}時点）</span></div>{{ end }}{{ end }}
     </div>
     <a href="{{ $rk }}" class="sticky-cta-btn" rel="nofollow sponsored" target="_blank">楽天で今の価格を見る</a>

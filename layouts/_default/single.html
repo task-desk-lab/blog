@@ -257,7 +257,7 @@
          (partial "affiliate_cta.html" (dict
             "rakuten" $rk "amazon" $az "primary" true
             "rakutenLabel" "楽天で最新価格を見る" "amazonLabel" $azLabel))
-         (partial "alt_products.html" (dict "alts" $alts "self" .Params.product_name)) }}
+         (cond (isset .Params "compare_box") (partial "compare_box.html" .) (partial "alt_products.html" (dict "alts" $alts "self" .Params.product_name))) }}
     {{ $ctaA = replace $ctaA "$" "$$" }}{{/* keep regexp replacement literal */}}
     {{ $ctaB := printf "%s" (partial "affiliate_cta.html" (dict
          "rakuten" $rk "amazon" $az "primary" true
